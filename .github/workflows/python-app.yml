@@ -5,7 +5,7 @@ name: Python application
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main", "test/try-gh-action"]
   pull_request:
     branches: [ "main" ]
 
